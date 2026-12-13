@@ -1,0 +1,10 @@
+
+venv/
+__pycache__/
+*.pyc
+
+.env
+
+base_datos/*.db
+
+.vscode/
